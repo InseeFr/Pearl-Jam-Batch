@@ -8,13 +8,13 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.1</version>
+		<version>4.2.0</version>
 		<relativePath/>
 	</parent>
 
 	<groupId>fr.insee.pearljam</groupId>
 	<artifactId>pearljam-batch</artifactId>
-	<version>3.9.3</version>
+	<version>3.9.4</version>
 	<packaging>jar</packaging>
 	<name>pearljam-batch</name>
 	<description>PearlJam Batch</description>
@@ -30,7 +30,6 @@
 		<jaxb.runtime.version>4.0.5</jaxb.runtime.version>
 		<sonar.projectKey>InseeFr_Pearl-Jam-Batch</sonar.projectKey>
 		<sonar.organization>inseefr</sonar.organization>
-		<postgresql.version>42.7.11</postgresql.version>
 	</properties>
 
 	<dependencies>
